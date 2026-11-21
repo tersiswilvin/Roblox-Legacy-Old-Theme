@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name         Roblox Legacy Old Theme (Dev)
-@version      20261108-01.1.5
+@version      20261121-00.1.5
 @namespace    userstyles.world/user/tersiswilvin
 @description  A heavily modified Roblox Old Light Theme (2019) by GalactiCosmo aimed to be more accurate with customizable options.
 @author       tersiswilvin
@@ -9224,8 +9224,8 @@
     @WatermarkEnabled: true;
     /* @WatermarkStyle: Release; */
     @Version: "1.5";
-    @VersionDate: "20261108";
-    @VersionBuild: "01";
+    @VersionDate: "20261121";
+    @VersionBuild: "00";
     .simplebar-offset when not (@WatermarkEnabled = None) and (@WatermarkEnabled = true) {
         bottom: 43.4px !important;
         .simplebar-content {
@@ -18111,7 +18111,7 @@
 
     /*/=={ Buttons }==/*/
     /*/== Green Buttons ==/*/
-    .btn-cta-lg, .btn-growth-lg, .btn-primary-lg, .bg-action-emphasis, .btn-common-play-game-lg, a.btn-common-play-game-lg, button.btn-common-play-game-lg, .btn-branded-robux-white-lg, a.btn-branded-robux-white-lg, button.btn-branded-robux-white-lg {
+    .btn-cta-lg, .btn-growth-lg, .btn-primary-lg, .btn-common-play-game-lg, a.btn-common-play-game-lg, button.btn-common-play-game-lg, .game-play-button-lg, a.game-play-button-lg, button.game-play-button-lg, .btn-branded-robux-white-lg, a.btn-branded-robux-white-lg, button.btn-branded-robux-white-lg {
         .light-theme & {
             & when (@BoxShadows = 1) and (@TransitionalAnimations = 1) {
                 -webkit-transition: box-shadow 200ms ease-in-out;
