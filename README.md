@@ -152,7 +152,7 @@ Join using the invite url [here](https://discord.gg/sXZkehbWh6).
   - DashBlox
   - Roblox+ <b>`Extension Deprecated`</b>
   - RoPro
-  - RoSeal
+  - RoSeal <b>`Extension Deprecated`</b>
   - RoGold
 - Supports both Light and Dark themes.
 - Supports low resolution devices and high PPI/DPI ([Pixels Per Inch](https://en.wikipedia.org/wiki/Pixel_density)/[Dots Per Inch](https://en.wikipedia.org/wiki/Dots_per_inch)) monitors.
